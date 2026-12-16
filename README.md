@@ -413,7 +413,7 @@ The `UserAccount` contract provides the account management layer of QPay. Its re
 
 1. **Clone the repository:**
    ```bash
-   git clone [https://github.com/rocker-bell/Qpay.git](https://github.com/rocker-bell/Qpay.git)
+   git clone [https://github.com/AnacOnline/Qpay.git](https://github.com/AnacOnline/Qpay.git)
    cd Qpay
    ```
 
@@ -485,7 +485,7 @@ QPay is designed with the possibility of becoming more than a basic peer-to-peer
 
 
 
-- **QPay GitHub Repository:** [github.com/rocker-bell/Qpay](https://github.com/rocker-bell/Qpay)
+- **QPay GitHub Repository:** [github.com/AnacOnline/Qpay](https://github.com/AnacOnline/Qpay)
 - **QDay Testnet Explorer:** [explorer-test.qday.info](https://explorer-test.qday.info/)
 - **CreditToken (`CRDT`) Contract:** [0xa052d0744F093ff0175177C9370f806308d825c9](https://explorer-test.qday.info/address/0xa052d0744F093ff0175177C9370f806308d825c9)
 - **UserAccount Contract:** [0x07f9941C00Db33242023354559DD224CF677Db35](https://explorer-test.qday.info/address/0x07f9941C00Db33242023354559DD224CF677Db35)
@@ -520,11 +520,11 @@ Beyond human-to-human style transfers, QPay aims to serve as a programmable paym
 
 ## License
 
-© 2026 rocker_bell. All rights reserved.
+© 2026 AnacOnline. All rights reserved.
 
 This project and its source code are proprietary.
 
-Only the owner (rocker_bell) or explicitly designated parties may use, copy, modify, merge, publish, distribute, sublicense, or sell any part of this project.
+Only the owner (AnacOnline) or explicitly designated parties may use, copy, modify, merge, publish, distribute, sublicense, or sell any part of this project.
 
 Any unauthorized use, reproduction, modification, or distribution by others is strictly prohibited.
 
